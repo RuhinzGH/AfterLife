@@ -1,11 +1,11 @@
 {
   "source": "CISA Known Exploited Vulnerabilities Catalog",
   "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-  "catalog_version": "2026.12.04",
-  "date_released": "2026-12-04",
-  "fetched": "2026-12-07",
-  "kev_total": 1814,
-  "kev_ransomware": 362,
+  "catalog_version": "2026.12.11",
+  "date_released": "2026-12-11",
+  "fetched": "2026-12-14",
+  "kev_total": 1826,
+  "kev_ransomware": 364,
   "caveat": "KEV records observed, reported exploitation. Absence is not evidence of safety -- treat every count here as a floor, not a total.",
   "by_version": {
     "10": {

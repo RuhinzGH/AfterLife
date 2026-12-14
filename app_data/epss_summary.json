@@ -2,9 +2,9 @@
   "source": "FIRST Exploit Prediction Scoring System (EPSS)",
   "url": "https://www.first.org/epss/",
   "feed": "https://epss.empiricalsecurity.com/epss_scores-current.csv.gz",
-  "model": "model_version:v2026.06.15,score_date:2026-12-07T12:00:35Z",
-  "fetched": "2026-12-07",
-  "scored_universe": 420485,
+  "model": "model_version:v2026.06.15,score_date:2026-12-14T12:00:20Z",
+  "fetched": "2026-12-14",
+  "scored_universe": 426366,
   "act_threshold": 0.1,
   "meaning": "Probability that exploitation activity is OBSERVED in the next 30 days. Not a probability that this device is compromised, and it says nothing about impact. A forecast, refreshed daily.",
   "caveat": "EPSS complements severity, it does not replace it. A low-EPSS critical flaw in an exposed service is still worth patching.",
@@ -16,38 +16,38 @@
       "serious": 6524,
       "all": {
         "n": 8811,
-        "mean": 0.05243,
-        "median": 0.01006,
-        "over_threshold": 1035,
-        "expected_exploited": 462.0
+        "mean": 0.05227,
+        "median": 0.01007,
+        "over_threshold": 1031,
+        "expected_exploited": 460.5
       },
       "serious_all": {
         "n": 6524,
-        "mean": 0.05826,
-        "median": 0.00987,
-        "over_threshold": 883,
-        "expected_exploited": 380.1
+        "mean": 0.05805,
+        "median": 0.00988,
+        "over_threshold": 879,
+        "expected_exploited": 378.7
       },
       "serious_local": {
         "n": 3907,
-        "mean": 0.02659,
-        "median": 0.00588,
-        "over_threshold": 234,
-        "expected_exploited": 103.9
+        "mean": 0.02655,
+        "median": 0.00592,
+        "over_threshold": 235,
+        "expected_exploited": 103.7
       },
       "serious_remote": {
         "n": 2617,
-        "mean": 0.10553,
-        "median": 0.03151,
-        "over_threshold": 649,
-        "expected_exploited": 276.2
+        "mean": 0.10507,
+        "median": 0.03147,
+        "over_threshold": 644,
+        "expected_exploited": 275.0
       },
       "serious_kev": {
         "n": 211,
-        "mean": 0.36634,
-        "median": 0.22334,
+        "mean": 0.36347,
+        "median": 0.22316,
         "over_threshold": 142,
-        "expected_exploited": 77.3
+        "expected_exploited": 76.7
       },
       "local_less_exploited_than_remote": true
     },
@@ -58,38 +58,38 @@
       "serious": 4247,
       "all": {
         "n": 5598,
-        "mean": 0.02293,
-        "median": 0.00568,
+        "mean": 0.02289,
+        "median": 0.00572,
         "over_threshold": 189,
-        "expected_exploited": 128.3
+        "expected_exploited": 128.1
       },
       "serious_all": {
         "n": 4247,
-        "mean": 0.02524,
-        "median": 0.00542,
+        "mean": 0.02518,
+        "median": 0.00544,
         "over_threshold": 161,
-        "expected_exploited": 107.2
+        "expected_exploited": 106.9
       },
       "serious_local": {
         "n": 2912,
         "mean": 0.01354,
         "median": 0.00368,
-        "over_threshold": 58,
+        "over_threshold": 59,
         "expected_exploited": 39.4
       },
       "serious_remote": {
         "n": 1335,
-        "mean": 0.05077,
+        "mean": 0.05058,
         "median": 0.01273,
-        "over_threshold": 103,
-        "expected_exploited": 67.8
+        "over_threshold": 102,
+        "expected_exploited": 67.5
       },
       "serious_kev": {
         "n": 92,
-        "mean": 0.29016,
+        "mean": 0.28901,
         "median": 0.15341,
         "over_threshold": 55,
-        "expected_exploited": 26.7
+        "expected_exploited": 26.6
       },
       "local_less_exploited_than_remote": true
     }
